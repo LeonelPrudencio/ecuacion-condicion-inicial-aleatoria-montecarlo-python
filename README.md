@@ -18,11 +18,11 @@ $$
 
 A partir de esta expresión se obtienen
 
-\[
+$$
 \\mathbb{E}[X(t)]=\\beta+\\left(\\frac12-\\beta\\right)e^{-\\alpha t},
 \\qquad
 \\operatorname{Var}(X(t))=\\frac1{12}e^{-2\\alpha t}.
-\]
+$$
 
 **Nota conceptual:** la ecuación no contiene un término de difusión o ruido browniano. Por ello, el carácter aleatorio del modelo procede de la condición inicial `X0`, y es más preciso describirlo como una EDO con condición inicial aleatoria, no como una EDE estocástica impulsada por ruido.
 
